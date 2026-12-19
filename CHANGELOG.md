@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.4.1] - 2026-12-19
+
 ### Added
 - **Vision GGUF serving**: `--task-type` (env `TASK_TYPE`) selects the tensor
   serving path for LLM-kind backends, so an RF-DETR detection or segmentation
@@ -20,6 +22,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ### Fixed
 - Missing `<algorithm>` include in `tests/NeuriploPlatformE2eTest.cpp` that
   broke the build on GCC 15.
+
+### Changed
+- Build, release, and documentation URLs moved to the `neuriplo` GitHub organization.
+- Added the MIT license.
 
 ## [0.4.0] - 2026-10-05
 
@@ -271,8 +277,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Multi-backend plugin mode (built-in plus dlopen backends in one process).
 - Dynamic batching, LLM scheduler path, metrics, and e2e smoke scripts.
 
-[Unreleased]: https://github.com/olibartfast/neuriplo-kserve-runtime/compare/v0.3.2...HEAD
-[0.3.0]: https://github.com/olibartfast/neuriplo-kserve-runtime/compare/v0.2.0...v0.3.0
-[0.2.0]: https://github.com/olibartfast/neuriplo-kserve-runtime/compare/v0.1.0...v0.2.0
-[0.1.0]: https://github.com/olibartfast/neuriplo-kserve-runtime/releases/tag/v0.1.0
-[0.3.2]: https://github.com/olibartfast/neuriplo-kserve-runtime/compare/v0.3.1...v0.3.2
+[Unreleased]: https://github.com/neuriplo/neuriplo-kserve-runtime/compare/v0.4.1...HEAD
+[0.3.0]: https://github.com/neuriplo/neuriplo-kserve-runtime/compare/v0.2.0...v0.3.0
+[0.2.0]: https://github.com/neuriplo/neuriplo-kserve-runtime/compare/v0.1.0...v0.2.0
+[0.1.0]: https://github.com/neuriplo/neuriplo-kserve-runtime/releases/tag/v0.1.0
+[0.3.2]: https://github.com/neuriplo/neuriplo-kserve-runtime/compare/v0.3.1...v0.3.2
+[0.4.1]: https://github.com/neuriplo/neuriplo-kserve-runtime/compare/v0.4.0...v0.4.1
