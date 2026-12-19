@@ -128,7 +128,7 @@ if(NEURIPLO_RUNTIME_ENABLE_REAL_NEURIPLO)
         if(NOT EXISTS "${_NEURIPLO_CLONE_DIR}/CMakeLists.txt")
             execute_process(
                 COMMAND git clone --depth 1 --branch ${NEURIPLO_VERSION}
-                    https://github.com/olibartfast/neuriplo.git
+                    https://github.com/neuriplo/neuriplo.git
                     "${_NEURIPLO_CLONE_DIR}"
                 RESULT_VARIABLE _CLONE_RESULT
             )
@@ -230,7 +230,7 @@ if(NEURIPLO_RUNTIME_ENABLE_TASKS)
     endif()
     FetchContent_Declare(
         neuriplo-tasks
-        GIT_REPOSITORY https://github.com/olibartfast/neuriplo-tasks.git
+        GIT_REPOSITORY https://github.com/neuriplo/neuriplo-tasks.git
         GIT_TAG        ${NEURIPLO_TASKS_VERSION}
     )
     FetchContent_MakeAvailable(neuriplo-tasks)
