@@ -110,14 +110,14 @@ fi
 
 # Update Unreleased comparison link
 if grep -q "^\[Unreleased\]:.*" "$CHANGELOG"; then
-    sed -i "s|^\[Unreleased\]:.*|[Unreleased]: https://github.com/olibartfast/neuriplo-kserve-runtime/compare/v${NEXT}...HEAD|" "$CHANGELOG"
+    sed -i "s|^\[Unreleased\]:.*|[Unreleased]: https://github.com/neuriplo/neuriplo-kserve-runtime/compare/v${NEXT}...HEAD|" "$CHANGELOG"
 else
-    echo "[Unreleased]: https://github.com/olibartfast/neuriplo-kserve-runtime/compare/v${NEXT}...HEAD" >> "$CHANGELOG"
+    echo "[Unreleased]: https://github.com/neuriplo/neuriplo-kserve-runtime/compare/v${NEXT}...HEAD" >> "$CHANGELOG"
 fi
 
 # Add new version comparison link
 if ! grep -q "^\[${NEXT}\]:" "$CHANGELOG"; then
-    echo "[${NEXT}]: https://github.com/olibartfast/neuriplo-kserve-runtime/compare/v${CUR}...v${NEXT}" >> "$CHANGELOG"
+    echo "[${NEXT}]: https://github.com/neuriplo/neuriplo-kserve-runtime/compare/v${CUR}...v${NEXT}" >> "$CHANGELOG"
 fi
 
 # Commit

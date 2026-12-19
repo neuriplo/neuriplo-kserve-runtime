@@ -425,4 +425,4 @@ The default image still uses the stub execution path unless it is built with
 `NEURIPLO_RUNTIME_ENABLE_REAL_NEURIPLO=ON` and the corresponding `neuriplo`
 backend dependencies.
 
-[neuriplo]: https://github.com/olibartfast/neuriplo
+[neuriplo]: https://github.com/neuriplo/neuriplo
