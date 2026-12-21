@@ -22,7 +22,7 @@ include(FetchContent)
 
 # Pin third-party versions from a single source of truth.
 # Format: KEY=VALUE (one per line, blank lines and #-comments allowed).
-# Precedence: `cmake -D` > versions.env > the "develop" default below. `-D`
+# Precedence: `cmake -D` > versions.env > the "main" default below. `-D`
 # always creates a CACHE entry, and our own `set()` calls below never touch
 # the cache, so `DEFINED CACHE{...}` reliably tells a `-D` override apart from
 # the plain variable versions.env is about to set.
@@ -35,8 +35,8 @@ if(DEFINED CACHE{NEURIPLO_TASKS_VERSION})
     set(_NEURIPLO_TASKS_VERSION_FROM_CLI TRUE)
 endif()
 
-set(NEURIPLO_VERSION "develop")
-set(NEURIPLO_TASKS_VERSION "develop")
+set(NEURIPLO_VERSION "main")
+set(NEURIPLO_TASKS_VERSION "main")
 if(EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/versions.env")
     file(STRINGS "${CMAKE_CURRENT_SOURCE_DIR}/versions.env" _VERSIONS_ENV)
     foreach(_LINE IN LISTS _VERSIONS_ENV)
